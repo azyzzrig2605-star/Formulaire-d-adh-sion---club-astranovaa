@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulaire d’adhésion – Club Astranova</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+  <div class="bg-white p-8 rounded-2xl shadow-lg w-full max-w-3xl">
+    <h1 class="text-3xl font-bold mb-6 text-center">📋 Formulaire d’adhésion – Club Astranova</h1>
+    <form action="#" method="POST" class="space-y-6">
+
+      <!-- 1 Nom et Prénom -->
+      <div>
+        <label class="block font-medium mb-1">1️⃣ Nom et Prénom (الاسم واللقب)</label>
+        <input type="text" name="nom_prenom" required class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+
+      <!-- 2 Date de naissance / Âge -->
+      <div>
+        <label class="block font-medium mb-1">2️⃣ Date de naissance / Âge (تاريخ الميلاد / العمر)</label>
+        <input type="date" name="naissance" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+
+      <!-- 3 Téléphone ou Email -->
+      <div>
+        <label class="block font-medium mb-1">3️⃣ Numéro de téléphone ou E-mail (رقم الهاتف أو البريد الإلكتروني)</label>
+        <input type="text" name="contact" required class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+
+      <!-- 4 Niveau d’étude ou profession -->
+      <div>
+        <label class="block font-medium mb-1">4️⃣ Niveau d’étude ou profession (المستوى الدراسي أو المهنة – اختياري)</label>
+        <input type="text" name="etude_profession" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+
+      <!-- 5 Pourquoi rejoindre -->
+      <div>
+        <label class="block font-medium mb-1">5️⃣ Pourquoi souhaitez-vous rejoindre le Club Astranova ? (علاش تحب تنضم لـ Club Astranova؟)</label>
+        <textarea name="motivation" rows="3" required class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
+      </div>
+
+      <!-- 6 Domaines d’intérêt -->
+      <div>
+        <label class="block font-medium mb-1">6️⃣ Quels domaines vous intéressent le plus dans le club ? (شنوما المجالات اللي تهمّك أكثر في النادي؟)</label>
+        <div class="space-y-2">
+          <label><input type="checkbox" name="domaines" value="Culture & Art"> 🎭 Culture & Art / فن وثقافة</label><br>
+          <label><input type="checkbox" name="domaines" value="Environnement"> 🌍 Environnement / بيئة</label><br>
+          <label><input type="checkbox" name="domaines" value="Musique"> 🎶 Musique / موسيقى</label><br>
+          <label><input type="checkbox" name="domaines" value="Formation"> 📚 Formation / تكوين</label><br>
+          <label><input type="checkbox" name="domaines" value="Divertissement & Volontariat"> 🤝 Divertissement & Volontariat / ترفيه وتطوع</label><br>
+          <label><input type="checkbox" name="domaines" value="Autres"> Autres / أخرى</label>
+        </div>
+      </div>
+
+      <!-- 7 Talents -->
+      <div>
+        <label class="block font-medium mb-1">7️⃣ Avez-vous des talents, compétences ou expériences à partager avec le club ? (هل عندك مواهب، مهارات أو خبرة تحب تشارك بيها مع النادي؟)</label>
+        <textarea name="talents" rows="3" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
+      </div>
+
+      <!-- 8 Comment avez-vous connu -->
+      <div>
+        <label class="block font-medium mb-1">8️⃣ Comment avez-vous connu le Club Astranova ? (كيفاش عرفت بالنادي؟)</label>
+        <div class="space-y-2">
+          <label><input type="radio" name="connu" value="ami"> Par un ami / عن طريق صديق</label><br>
+          <label><input type="radio" name="connu" value="reseaux"> Réseaux sociaux / عبر السوشيال ميديا</label><br>
+          <label><input type="radio" name="connu" value="evenement"> Événement / تظاهرة</label><br>
+          <label><input type="radio" name="connu" value="autres"> Autres / أخرى</label>
+        </div>
+      </div>
+
+      <!-- 9 Découverte -->
+      <div>
+        <label class="block font-medium mb-1">9️⃣ Qu’aimeriez-vous découvrir ou apprendre au sein du club ? (شنية الحاجة اللي تحب تكتشفها أو تتعلمها أكثر في النادي؟)</label>
+        <textarea name="decouverte" rows="3" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
+      </div>
+
+      <!-- 10 Attentes -->
+      <div>
+        <label class="block font-medium mb-1">🔟 Qu’attendez-vous du club ? (شنية انتظاراتك من النادي؟)</label>
+        <textarea name="attentes" rows="3" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="w-full bg-blue-500 text-white py-3 rounded-lg hover:bg-blue-600 transition">✅ Envoyer l’adhésion</button>
+
+    </form>
+  </div>
+</body>
+</html>
